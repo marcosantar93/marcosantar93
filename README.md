@@ -1,16 +1,19 @@
 ### Hi, I'm Marco
 
-I build tools to understand neural network internals. Currently researching **activation steering** — how to reliably modify LLM behavior at inference time.
+Robotics & CV Engineer at Scale AI. Researching **mechanistic interpretability** and **LLM safety** in my spare time.
 
-#### Current Focus
-Studying why readable safety representations don't guarantee controllable behavior. Testing steering vectors across 8 LLMs to find what generalizes.
+#### Research
+
+**[Crystallized Safety](https://github.com/marcosantar93/crystallized-safety)** — Investigating layer-specific vulnerabilities in LLM safety mechanisms. Found 83% jailbreak rate on Mistral-7B via targeted activation steering, while Gemma and Llama remain resistant.
+
+**[Empathetic Language Bandwidth](https://github.com/marcosantar93/empathetic-language-bandwidth)** — Measuring how LLMs encode empathetic communication patterns. Discovered 3.8x variation in representational bandwidth across models of similar size.
 
 #### Background
-Cloud systems @ Caylent · SDE @ Amazon · Full-stack across startups
 
-#### Contact
-[Email](mailto:marcosantar93@gmail.com) · [LinkedIn](https://linkedin.com/in/marco-santarcangelo)
+Robotics & CV @ Scale AI · Cloud @ Caylent · SDE @ Amazon · Full-stack across startups
 
----
+Computer Engineering — Universidad Nacional de La Plata
 
-*Looking for ML research engineering roles focused on interpretability and alignment.*
+#### Links
+
+[Portfolio](https://marcosantar.com) · [Email](mailto:marcosantar93@gmail.com) · [LinkedIn](https://linkedin.com/in/marco-santarcangelo)
